@@ -1,0 +1,31 @@
+services:
+    python:
+        build: 
+            context: '..'
+            dockerfile: Dockerfile
+        container_name: web_scraping_python
+        depends_on:
+            - postgres
+        networks:
+            - web-scraping
+        extra_hosts:
+            - "host.docker.internal:host-gateway"
+    
+    postgres:
+        image: postgres:15-alpine
+        container_name: web_scraping_postgres
+        environment:
+            POSTGRES_USER: ${DATABASE_USER}
+            POSTGRES_PASSWORD: ${DATABASE_PASSWORD}
+            POSTGRES_DB: container${DATABASE_NAME}
+        ports:
+            - 5432:5432
+        volumes:
+            - ./volumes/postgres:/var/lib/postgresql/data
+        networks:
+            - web-scraping
+
+networks:
+    web-scraping:
+        driver: bridge
+        name: web-scraping

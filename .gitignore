@@ -1,0 +1,11 @@
+# Docker
+**/volumes/**
+
+# Python
+__pycache__/
+**/notebooks/**
+
+# Environment
+.env
+
+uv.lock

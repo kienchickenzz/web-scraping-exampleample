@@ -1,0 +1,23 @@
+{
+    "the-black-maria_991": {
+        "title": "The Black Maria",
+        "price": "Â£52.15",
+        "availability": 19,
+        "star_rating": 1,
+        "url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html"
+    },
+    "set-me-free_988": {
+        "title": "Set Me Free",
+        "price": "Â£17.46",
+        "availability": 19,
+        "star_rating": 5,
+        "url": "https://books.toscrape.com/catalogue/set-me-free_988/index.html"
+    },
+    "shakespeares-sonnets_989": {
+        "title": "Shakespeare's Sonnets",
+        "price": "Â£20.66",
+        "availability": 19,
+        "star_rating": 4,
+        "url": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html"
+    }
+}
