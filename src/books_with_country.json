@@ -5,7 +5,7 @@
     "availability": 19,
     "star_rating": 1,
     "url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html",
-    "publisher_country": "Madagascar"
+    "publisher_country": "Italy"
   },
   "set-me-free_988": {
     "title": "Set Me Free",
@@ -13,7 +13,7 @@
     "availability": 19,
     "star_rating": 5,
     "url": "https://books.toscrape.com/catalogue/set-me-free_988/index.html",
-    "publisher_country": "Djibouti"
+    "publisher_country": "Laos"
   },
   "shakespeares-sonnets_989": {
     "title": "Shakespeare's Sonnets",
@@ -21,6 +21,6 @@
     "availability": 19,
     "star_rating": 4,
     "url": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html",
-    "publisher_country": "Switzerland"
+    "publisher_country": "Guyana"
   }
 }
